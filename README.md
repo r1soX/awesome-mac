@@ -2162,6 +2162,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Selectric](https://selectric.io/) - Private search across email, documents, and chat apps.
 * [SensibleSideButtons](https://sensible-side-buttons.archagon.net) - Make mouse side buttons work for back and forward in more apps. [![][OSS]](https://github.com/archagon/sensible-side-buttons)
 * [skhd](https://github.com/koekeishiya/skhd) - Simple hotkey daemon for macOS. [![][OSS] ![][FREE]](https://github.com/koekeishiya/skhd)
+* [SmoothSay](https://github.com/r1soX/SmoothSay) - 100% offline voice dictation, RU↔EN translation, meeting recorder, and 1-click local AI editor for Apple Silicon Macs. [![][OSS]](https://github.com/r1soX/SmoothSay) ![][FREE]
 * [Strategr](https://khrykin.github.io/strategr/) - Time-boxing planner for structuring your day. [![][OSS] ![][FREE]](https://github.com/khrykin/StrategrDesktop)
 * [StrokeMouse](https://strokemouse.com) - Custom mouse gestures that can trigger keyboard shortcuts, open apps, perform window actions, run shell commands, or execute AppleScript after drawing a stroke. [![][OSS]](https://github.com/Licoy/StrokeMouse) ![][FREE]
 * [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - Text productivity tool with a customizable action bar and AI extensions. [![][APP]](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
